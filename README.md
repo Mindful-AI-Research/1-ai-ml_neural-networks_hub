@@ -108,7 +108,7 @@
 >  
 > - [*What makes a harness a harness: necessary and sufficient conditions for an agent harness*](https://github.com/Mindful-AI-Assistants/1-AI_Machine-Learning_Hub/blob/62bc39daece25e1c4f60a388c79b197b61dd0034/What%20makes%20a%20harness%20a%20harness%20-%20Sandeco%20Macedo.pdf)
 >  
-> - [*Reinforcement Learning - Industrial Applications of Intelligent Agents*]()
+> - [*Reinforcement Learning - Industrial Applications of Intelligent Agents*](https://github.com/Mindful-AI-Research/1-ai-ml_neural-networks_hub/blob/b6615e09cfad57f64a539ab4cb552868e806c92c/Reinforcement%20Learning-Phil%20Winder.pdf)
 > 
 > <br>
 >
