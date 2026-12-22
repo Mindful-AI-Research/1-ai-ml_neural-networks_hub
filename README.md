@@ -85,20 +85,14 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
 
 
-<br>
-
-#
-
-<br>
+<br><br>
 <!-- ========= END NOTE ========= -->
 
 
-
-<br>
-
-#
-
-<br>
+>  [!TIP]
+>  
+> ### 🦾🤖🪽 Related Project in this Series:
+>
 >
 > **AI/ML Project 2 · Computer Vision · Helipoint Detector**
 >
@@ -120,11 +114,7 @@
 <p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
 
 
-<br>
-
-#
-
-<br>
+<br><br>
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
 
 
@@ -133,7 +123,7 @@
 <!-- ========= START Repo TIP ========= -->
 > [!NOTE]
 > 
-> ### 🦾👁️🪽 AI Resources
+> ### 🦾🤖🪽 AI Resources
 >
 > High-signal links for learning, building, and understanding modern AI systems.
 > 
