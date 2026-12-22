@@ -118,6 +118,24 @@
 
 
 
+> [!IMPORTANT]
+> ### 🧠 Quick Glance: How AI Learns
+>
+> Signals come in, get weighted, combined and transformed into an output. Training adjusts the weights so predictions improve.
+>
+> 🔗 [**How Neural Networks Learn: From Brain Cells to Artificial Neurons**](how-neural-networks-learn/eng/how-neural-networks-learn.md)
+
+
+<br><br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
+
+<br><br>
+<!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
+
+
+
 <!-- ========= START Repo TIP ========= -->
 > [!NOTE]
 > 
