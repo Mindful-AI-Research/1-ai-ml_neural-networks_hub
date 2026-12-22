@@ -1,30 +1,30 @@
 # How Neural Networks Learn: From Brain Cells to Artificial Neurons
 
-<br>
+<br><br>
 
 >[!IMPORTANT]
 >
 > **The central idea:** signals are received, weighted, combined, and transformed into an output. During training, a neural network updates its weights so that its predictions become more accurate.
 
-<br>
+<br><br>
 
 
 Artificial intelligence draws inspiration from the way biological neurons process information. Although a computer model is not a living brain cell, both systems can be described through a useful shared idea: receiving signals, combining information, and producing an output.
 
-<br>
+<br><br>
 
 ## 1. How a biological neuron works
 
 A biological neuron receives information through structures called **dendrites**. These branches collect signals from other neurons and carry them toward the cell body, where incoming activity is integrated.
 
 
-<br>
+<br><br>
 
 When the combined input is strong enough to reach a threshold, the neuron generates a brief electrical event known as an **action potential**, or *spike*.
 
 In a simplified description, the neuron's voltage rises beyond a threshold of approximately **−55 mV** and then returns toward its resting level, around **−70 mV**. The electrical impulse travels along the **axon**, which carries the signal away from the cell body. A **myelin sheath** surrounding parts of the axon helps the impulse travel more quickly. At the axon terminals, the signal is passed on to other cells.
 
-<br>
+<br><br>
 
 ## 2. How an artificial neuron processes information
 
@@ -53,7 +53,7 @@ y = f(z)
 > Here, \(x_i\) represents an input, \(w_i\) its weight, \(b\) the bias, and \(f\) the activation function.
 
 
-<br>
+<br><br>
 
 ### Biological and artificial neurons compared
 
@@ -66,7 +66,7 @@ y = f(z)
 | The axon carries the impulse onward | The output is passed to another neuron or layer |
 
 
-<br>
+<br><br>
 
 
 ## 3. Learning through connections and scale
@@ -82,15 +82,15 @@ The more useful the adjustments, the better the network becomes at mapping input
 > **A remarkable idea:** one of today's most powerful technologies takes inspiration from one of nature's oldest information-processing systems: the human brain.
 
 
-<br>
+<br><br>
 
 
 ## Illustration: A signal moving through an artificial neuron
 
 The illustration below is a simplified representation of an artificial neuron. Input signals are weighted, combined with a bias, passed through an activation function, and transformed into an output.
 
-<br>
+<br><br>
 
-![Artificial neuron: input signals, weighted processing and output](.assets/artificial-neuron.svg)
+![Artificial neuron: input signals, weighted processing and output](how-neural-networks-learn/artificial-neuron.svg)
 
 
