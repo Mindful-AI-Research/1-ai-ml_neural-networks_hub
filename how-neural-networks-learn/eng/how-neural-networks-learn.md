@@ -92,6 +92,6 @@ The illustration below is a simplified representation of an artificial neuron. I
 
 <br><br>
 
-![Artificial neuron: input signals, weighted processing and output](how-neural-networks-learn/eng/artificial-neuron.svg)
+![Artificial neuron: input signals, weighted processing and output](artificial-neuron.svg)
 
 
