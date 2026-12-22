@@ -37,18 +37,19 @@ In simplified mathematical form:
 
 <br>
 
-\[
+*This sentence marks a centered formula:*
+
+$$
 z = \sum_{i=1}^{n} w_i x_i + b
-\]
+$$
 
-\[
+$$
 y = f(z)
-\]
-
+$$
 
 <br>
 
-> Here, \(x_i\) represents an input, \(w_i\) its weight, \(b\) the bias, and \(f\) the activation function.
+> *This sentence contains inline formulas:* here, $x_i$ represents an input, $w_i$ its weight, $b$ the bias, and $f$ the activation function.
 
 
 <br>
@@ -91,6 +92,6 @@ The illustration below is a simplified representation of an artificial neuron. I
 
 <br><br>
 
-![Artificial neuron: input signals, weighted processing and output](how-neural-networks-learn/artificial-neuron.svg)
+![Artificial neuron: input signals, weighted processing and output](how-neural-networks-learn/eng/artificial-neuron.svg)
 
 
