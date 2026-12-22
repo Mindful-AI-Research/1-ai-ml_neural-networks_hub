@@ -75,12 +75,15 @@
 <!-- ========= START NOTE ========= -->
 > [!WARNING]
 >
->  *  ⚠️ Projects may be made [publicly available]() whenever possible  
+> ⚠️ Projects may be publicly shared when permitted.  
+> The focus is on applied, hands-on learning with real datasets in AI governance and security contexts.  
+> All sensitive content remains protected in private repositories when required.
 >
-> * The course emphasizes **hands-on experience** with real datasets
-> * Activities follow [**PUC-SP academic and ethical guidelines**]()
-> * Restricted material remains **confidential**
-> * Extension activities are part of the course design and connect technical work to community-facing impact
+
+<br><br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
 
 <br>
 
@@ -90,8 +93,45 @@
 <!-- ========= END NOTE ========= -->
 
 
+
+<br>
+
+#
+
+<br>
+>
+> **AI/ML Project 2 · Computer Vision · Helipoint Detector**
+>
+> Explore the complementary geospatial intelligence system focused on satellite-based helipad detection:
+>
+> 🔗 [**Helipoint Detector — Computer Vision Project**](https://github.com/Mindful-AI-Assistants/3-project-ai-ml-yolo-helipoint-detector)
+>
+>
+> #
+>
+> ###  Related Project in this Series:
+>
+> 🔗 **[AI/ML Project 1 · Computer Vision · EMNIST Vision Intelligence](https://github.com/Mindful-AI-Assistants/2-project-ai-ml-emnist-vision-intelligence)**
+>
+> A deep learning system for handwritten character recognition using PyTorch and Streamlit.
+
+<br><br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
+
+<br>
+
+#
+
+<br>
+<!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
+
+
+
+
 <!-- ========= START Repo TIP ========= -->
-> [!TIP]
+> [!NOTE]
 > 
 > ### 🦾👁️🪽 AI Resources
 >
