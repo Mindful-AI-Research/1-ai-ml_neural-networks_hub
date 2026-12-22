@@ -8,12 +8,6 @@
 
 
 
-<br>
-
-**\[[🇧🇷 Português](README.pt_BR.md)\] \[**[🇺🇸 English](README.md)**\]**
-
-<br><br>
-
 <!-- ========= Start REPO TITLE ========= -->
 # <p align="center">1 - [AI / ML]() · [Neural Networks]() · [Hub]() 🦾👁️🪽 </p> 
 
