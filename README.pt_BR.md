@@ -9,13 +9,13 @@
 
 
 <!-- ========= Start REPO TITLE ========= -->
-# <p align="center">1 - [AI / ML]() · [Neural Networks]() · [Hub]() 🦾👁️🪽 </p> 
+# <p align="center">1 - [IA / ML]() · [Redes Neurais]() · [Hub]() 🦾👁️🪽 </p> 
 
-### <p align="center">A structured journey through **Neural Networks**, from foundational concepts to advanced architectures, combining theory, hands-on experimentation, model development, and real-world AI applications.</p>
+### <p align="center">Uma jornada estruturada pelas **Redes Neurais**, dos conceitos fundamentais às arquiteturas avançadas, combinando teoria, experimentação prática, desenvolvimento de modelos e aplicações reais de IA.</p>
 
  <br> <br>
 
-#### <p align="center"> PUC-SP • 5th and  6th  Semester • 2026 </p> <p align="center"> Neural Networks • Deep Learning • Real-world Applications </p> 
+#### <p align="center"> PUC-SP • 5º e 6º Semestre • 2026 </p> <p align="center"> Redes Neurais • Deep Learning • Aplicações do Mundo Real </p> 
 
 <br><br>
 <!-- ========= END REPO TITLE ========= -->
@@ -33,8 +33,8 @@
 <!-- ========= END START BADGES ========= -->
 
 <!-- ========= Start Teaser ========= -->
-###### <p align="center"> ✨ **Training models to predict the next token... while humans question the previous one .** ✨
-###### <p align="center"> ***Turning papers into projects, confusion into intuition, and GPUs into room heaters since forever***
+###### <p align="center"> ✨ **Treinando modelos para prever o próximo token... enquanto humanos questionam o anterior .** ✨
+###### <p align="center"> ***Transformando artigos em projetos, confusão em intuição e GPUs em aquecedores de ambiente desde sempre***
 #### <p align="center"> ⚡️
 
 <br>
@@ -60,12 +60,12 @@
 <!-- =========  END PUC HEADER GIF ========= -->
 
 <!-- ======================================= Start nstitucional INFOR ===========================================  -->
-[**Institution:**]() Pontifical Catholic University of São Paulo (PUC-SP)  <br>
-[**School:**]() FACEI — Computer Science Department  <br>
-[**Course:**]() BSc in Human-Centered AI & Data Science • 5th and  6th Semester • 2026 <br>
-[**Subject:**](): AI / ML  - Neural Networks  <br>
+[**Instituição:**]() Pontifícia Universidade Católica de São Paulo (PUC-SP)  <br>
+[**Faculdade:**]() FACEI — Departamento de Ciência da Computação  <br>
+[**Curso:**]() Bacharelado em IA Centrada no Ser Humano e Ciência de Dados • 5º e 6º Semestre • 2026 <br>
+[**Disciplina:**](): IA / ML  - Redes Neurais  <br>
 **Professor:**  [✨ Rooney Ribeiro Albuquerque Coelho](https://www.linkedin.com/in/rooney-coelho-320857182/)  <br>
-**Author:** [Fabiana ⚡️ Campnari]() 
+**Autora:** [Fabiana ⚡️ Campnari]() 
 
 <br>
 
@@ -78,9 +78,9 @@
 <!-- ========= START NOTE ========= -->
 > [!WARNING]
 >
-> ⚠️ Projects may be publicly shared when permitted.  
-> The focus is on applied, hands-on learning with real datasets in AI governance and security contexts.  
-> All sensitive content remains protected in private repositories when required.
+> ⚠️ Os projetos podem ser compartilhados publicamente quando permitido.  
+> O foco está no aprendizado aplicado e prático, com conjuntos de dados reais em contextos de governança e segurança de IA.  
+> Todo conteúdo sensível permanece protegido em repositórios privados quando necessário.
 >
 
 <br><br>
@@ -94,21 +94,21 @@
 
 >  [!TIP]
 >  
-> ### 🦾🤖🪽 Related Project in this Series:
+> ### 🦾🤖🪽 Projeto relacionado desta série:
 >
 >
-> **AI/ML Project 2 · Computer Vision · Helipoint Detector**
+> **Projeto de IA/ML 2 · Visão Computacional · Helipoint Detector**
 >
-> Explore the complementary geospatial intelligence system focused on satellite-based helipad detection:
+> Explore o sistema complementar de inteligência geoespacial voltado à detecção de heliportos por satélite:
 >
-> 🔗 [**Helipoint Detector — Computer Vision Project**](https://github.com/Mindful-AI-Assistants/3-project-ai-ml-yolo-helipoint-detector)
+> 🔗 [**Helipoint Detector — Projeto de Visão Computacional**](https://github.com/Mindful-AI-Assistants/3-project-ai-ml-yolo-helipoint-detector)
 >
 >
 > #
 >
-> 🔗 **[AI/ML Project 1 · Computer Vision · EMNIST Vision Intelligence](https://github.com/Mindful-AI-Assistants/2-project-ai-ml-emnist-vision-intelligence)**
+> 🔗 **[Projeto de IA/ML 1 · Visão Computacional · EMNIST Vision Intelligence](https://github.com/Mindful-AI-Assistants/2-project-ai-ml-emnist-vision-intelligence)**
 >
-> A deep learning system for handwritten character recognition using PyTorch and Streamlit.
+> Um sistema de deep learning para reconhecimento de caracteres manuscritos usando PyTorch e Streamlit.
 
 <br><br>
 
@@ -143,13 +143,13 @@
 <!-- ========= START Repo TIP ========= -->
 > [!NOTE]
 > 
-> ### 🦾🤖🪽 AI Resources
+> ### 🦾🤖🪽 Recursos de IA
 >
-> High-signal links for learning, building, and understanding modern AI systems.
+> Links de alto sinal para aprender, construir e entender sistemas modernos de IA.
 > 
 > <br>
 >
-> 📗**Core Reading**
+> 📗**Leituras Essenciais**
 > - [*Hands-On Machine Learning with Scikit-Learn & TensorFlow* - Aurélien Géron](https://github.com/Mindful-AI-Assistants/1-AI-MachineLearning_Main_Repository-PUCSP/blob/592fb02bd2868e9342d8584d57dcded7c15f41d1/Hands%20On%20Machine%20Learning%20with%20Scikit%20Learn%20and%20TensorFlow.pdf)
 >
 > - [*Artificial Intelligence: A Modern Approach* - Peter Norvig & Stuart Russell](https://github.com/Mindful-AI-Assistants/1-AI_Machine-Learning_Hub/blob/67b85178e068072f89a4b6d0fc2d58daba0c08b4/AI_MLPapers_%20Books_Etc/AI_A_Modern_Approach-Peter-Norvig_Stuart-Russell.pdf)
@@ -162,26 +162,26 @@
 > 
 > <br>
 >
-> 🔗 **References**
+> 🔗 **Referências**
 > 
-> - [Stanford Online — AI Programs](https://stanford.io/ai)
-> - [Building LLMs — Yann Dubois (Stanford / Alpaca)](https://youtu.be/9vM4p9NN0Ts?si=ubYz-Q_q3Oewh-4j)
-> - [CS229: Machine Learning — Stanford](https://cs229.stanford.edu)
-> - [LLMs Intro — Andrej Karpathy](https://youtu.be/zjkBMFhNj_g?si=7eWvh9x_jOQGlnfA)
-> - [Karpathy Blog](https://karpathy.github.io/)
-> - [Software Is Changing (Again)](https://www.youtube.com/watch?v=LCEmiRjPEtQ)
-> - [AI Inference vs Training — Cloudflare](https://www.cloudflare.com/learning/ai/inference-vs-training/)
-> - [RNNs Effectiveness](https://karpathy.github.io/2015/05/21/rnn-effectiveness/)
+> - [Stanford Online — Programas de IA](https://stanford.io/ai)
+> - [Construindo LLMs — Yann Dubois (Stanford / Alpaca)](https://youtu.be/9vM4p9NN0Ts?si=ubYz-Q_q3Oewh-4j)
+> - [CS229: Aprendizado de Máquina — Stanford](https://cs229.stanford.edu)
+> - [Introdução a LLMs — Andrej Karpathy](https://youtu.be/zjkBMFhNj_g?si=7eWvh9x_jOQGlnfA)
+> - [Blog do Karpathy](https://karpathy.github.io/)
+> - [O software está mudando (de novo)](https://www.youtube.com/watch?v=LCEmiRjPEtQ)
+> - [Inferência vs. treinamento de IA — Cloudflare](https://www.cloudflare.com/learning/ai/inference-vs-training/)
+> - [A eficácia das RNNs](https://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 > - [`run.c` (llama2.c)](https://github.com/karpathy/llama2.c/blob/350e04fe35433e6d2941dce5a1f53308f87058eb/run.c)
 >
 >  <br>
 >
->   🛠 **Tools**
->  - [Teachable Machine](https://teachablemachine.withgoogle.com);  a lightweight, browser-based tool from Google for rapidly training and testing image classifiers with your own data.
+>   🛠 **Ferramentas**
+>  - [Teachable Machine](https://teachablemachine.withgoogle.com);  uma ferramenta leve, baseada em navegador, do Google para treinar e testar rapidamente classificadores de imagens com seus próprios dados.
 >
 >  <br>
 >
-> [_Signal]() > noise. [Curiosity]() > hype. [Coffee]() > convergence._
+> [_Sinal]() > ruído. [Curiosidade]() > hype. [Café]() > convergência._
 
 <br><br>
 <!-- ========= END Repo TIP ========= -->
@@ -192,10 +192,10 @@ https://github.com/user-attachments/assets/b937a30a-bb12-449e-b2a9-5d7add9ac488
 
 <br>
 
-> **Reference**  
-> Dubois, Y. (2024). *Introduction to Building Large Language Models* [Video].  
-> Stanford University — CS229 Machine Learning.  
-> Available at: [Watch on YouTube](https://youtu.be/9vM4p9NN0Ts)
+> **Referência**  
+> Dubois, Y. (2024). *Introdução à construção de grandes modelos de linguagem* [Vídeo].  
+> Universidade Stanford — CS229 Aprendizado de Máquina.  
+> Disponível em: [Assista no YouTube](https://youtu.be/9vM4p9NN0Ts)
 
 <br><br><br><br>
 <!-- ========= END Video building-llms-yann-dubois-stanford-cs229-2024 ========= -->
@@ -203,20 +203,20 @@ https://github.com/user-attachments/assets/b937a30a-bb12-449e-b2a9-5d7add9ac488
 
 
 <!-- ========= START Repo Introductio ========= -->
-## [Course Roadmap — Neural Networks]()
+## [Roteiro do Curso — Redes Neurais]()
 
 <br>
 
-This repository outlines a structured journey from [*foundations to advanced Neural Networks architectures**](), combining theory, hands-on practice, and real-world applications.
+Este repositório apresenta uma jornada estruturada [*dos fundamentos às arquiteturas avançadas de Redes Neurais**](), combinando teoria, prática e aplicações do mundo real.
 
 <br>
 
-[**Phase I — MLP**]() → fundamentals, training, evaluation  
-[**Phase II — Deep Learning**]() → CNNs, RNNs, GANs, Reinforcement Learning  
+[**Fase I — MLP**]() → fundamentos, treinamento, avaliação  
+[**Fase II — Deep Learning**]() → CNNs, RNNs, GANs, Aprendizado por Reforço  
 
 <br>
 
-`foundations → modeling → training → applications`
+`fundamentos → modelagem → treinamento → aplicações`
 
 <br><br>
 <!-- ========= END Repo Introductio ========= -->
@@ -224,17 +224,17 @@ This repository outlines a structured journey from [*foundations to advanced Neu
 
 <!-- ======================================= 🏄‍♀️ Start BODY ===========================================  -->
 
-## [What is Machine Learning?]() 
+## [O que é Machine Learning?]() 
 
 <br>
 
-Imagine teaching a robot puppy to fetch a ball. You show it many examples (data), it tries, makes mistakes, and improves over time without explicit instructions.  
+Imagine ensinar um cachorrinho robô a buscar uma bola. Você mostra muitos exemplos (dados), ele tenta, erra e melhora com o tempo, sem instruções explícitas.  
 
-That’s Machine Learning: systems that learn patterns from data.
+Isso é Machine Learning: sistemas que aprendem padrões a partir de dados.
 
 <br><br>
 
-## [Types de Neural Networks in Artificial Intelligence]()
+## [Tipos de Redes Neurais em Inteligência Artificial]()
 
 
 <p align="center">
@@ -244,50 +244,50 @@ That’s Machine Learning: systems that learn patterns from data.
 <br><br>
 
 
-## Table of Contents
+## Índice
 
-- [Course Roadmap — Neural Networks](#course-roadmap--neural-networks)
-- [What is Machine Learning?](#what-is-machine-learning)
-- [Architecture Applications](#architecture-applications---core-learning-pillars)
-- [Neural Networks Course Roadmap](#neural-networks-course-roadmap)
-- [Folder Structure](#folder-structure)
-- [Related Project Repositories](#related-project-repositories)
-- [How to Use This Repo](#how-to-use-this-repo)
-- [Grading & Assessment](#grading--assessment)
-- [Learning Resources](#learning-resources)
-- [Tooling Stack](#tooling-stack)
-- [Contributing Guidelines](#contributing-guidelines)
-- [Bibliographic References](#bibliographic-references)
-- [Contact Us](#contact-us)
+- [Roteiro do Curso — Redes Neurais](#roteiro-do-curso--redes-neurais)
+- [O que é Machine Learning?](#o-que-é-machine-learning)
+- [Aplicações das Arquiteturas](#aplicações-das-arquiteturas---pilares-centrais-de-aprendizado)
+- [Roteiro do Curso de Redes Neurais](#roteiro-do-curso-de-redes-neurais)
+- [Estrutura de Pastas](#estrutura-de-pastas)
+- [Repositórios de Projetos Relacionados](#repositórios-de-projetos-relacionados)
+- [Como Usar Este Repositório](#como-usar-este-repositório)
+- [Notas e Avaliação](#notas-e-avaliação)
+- [Recursos de Aprendizado](#recursos-de-aprendizado)
+- [Stack de Ferramentas](#stack-de-ferramentas)
+- [Diretrizes de Contribuição](#diretrizes-de-contribuição)
+- [Referências Bibliográficas](#referências-bibliográficas)
+- [Fale Conosco](#contact-us)
 
 
 <br><br>
 
 
 
-## [Architecture Applications - Core Learning Pillars]()
+## [Aplicações das Arquiteturas - Pilares Centrais de Aprendizado]()
 
 <br>
 
-| [**Acronym**]() | [**Full Name**]() | [**Primary Application**]() | [**Real-World Use**]() |
+| [**Sigla**]() | [**Nome Completo**]() | [**Aplicação Principal**]() | [**Uso no Mundo Real**]() |
 |-----------------|------------------|-----------------------------|------------------------|
-| [**CNN**]() | Convolutional Neural Network | **Computer Vision** | Image classification<br>Object detection<br>Facial recognition |
-| [**MLP**]() | Multilayer Perceptron | **Classic Neural Networks** | Tabular prediction<br>Regression<br>Binary classification |
-| [**RNN**]() | Recurrent Neural Network | **Sequential Data** | Text generation<br>Time series forecasting<br>Speech recognition |
-| [**GAN**]() | Generative Adversarial Network | **Data Generation** | Image synthesis<br>Data augmentation<br>Creative AI |
+| [**CNN**]() | Rede Neural Convolucional | **Visão Computacional** | Classificação de imagens<br>Detecção de objetos<br>Reconhecimento facial |
+| [**MLP**]() | Perceptron Multicamadas | **Redes Neurais Clássicas** | Previsão tabular<br>Regressão<br>Classificação binária |
+| [**RNN**]() | Rede Neural Recorrente | **Dados Sequenciais** | Geração de texto<br>Previsão de séries temporais<br>Reconhecimento de fala |
+| [**GAN**]() | Rede Generativa Adversarial | **Geração de Dados** | Síntese de imagens<br>Aumento de dados<br>IA criativa |
 
 
 
 <br><br>
 
 
-##  [Neural Networks Course Roadmap]()
+##  [Roteiro do Curso de Redes Neurais]()
 
 <br><br>
 
 > [!TIP]
-> - **Part I** → fundamentos e MLP  
-> - **Part II** → visão computacional e modelos avançados  
+> - **Parte I** → fundamentos e MLP  
+> - **Parte II** → visão computacional e modelos avançados  
 > - Progressão: **teoria → prática → aplicações**
 
 
@@ -295,35 +295,35 @@ That’s Machine Learning: systems that learn patterns from data.
 
 
 
-| [Week]() | [Topic Summary]()                                                                 | [Notes/Files]()               |
+| [Semana]() | [Resumo do Tópico]()                                                                 | [Notas/Arquivos]()               |
 |------|-------------------------------------------------------------------------------|--------------------------------------|
-|      | 🧠 **Part I — MLP (Foundations)**                                             |                                      |
-| 1    | [Intro to Machine Learning]()                                                  | `/week-1/intro-ml.ipynb`             |
-| 2    | [Perceptron & basics of Neural Networks (MLP)]()                                  | `/week-2/perceptron/`                |
-| 3    | [Training fundamentals: Loss & Hyperparameters]()                                 | `/week-3/training/`                  |
-| 4    | [Building MLPs with TensorFlow & PyTorch]()                                        | `/week-4/tf-pytorch/`                |
-| 5    | [Evaluating MLPs: Metrics & data handling]()                                       | `/week-5/evaluation/`                |
-| 6    | [Data preprocessing & feature engineering]()                                       | `/week-6/preprocessing/`             |
-| 7    | [Advanced MLPs & preprocessing (PyTorch/TensorFlow)]()                            | `/week-8/advanced-nns/`              |
-| 8    | [Advanced MLPs, preprocessing, TensorBoard (PyTorch/TensorFlow)]()                   | `/week-8/advanced-nns/`              |
+|      | 🧠 **Parte I — MLP (Fundamentos)**                                             |                                      |
+| 1    | [Introdução ao Machine Learning]()                                                  | `/week-1/intro-ml.ipynb`             |
+| 2    | [Perceptron e noções básicas de Redes Neurais (MLP)]()                                  | `/week-2/perceptron/`                |
+| 3    | [Fundamentos do treinamento: Perda e Hiperparâmetros]()                                 | `/week-3/training/`                  |
+| 4    | [Construindo MLPs com TensorFlow e PyTorch]()                                        | `/week-4/tf-pytorch/`                |
+| 5    | [Avaliando MLPs: Métricas e tratamento de dados]()                                       | `/week-5/evaluation/`                |
+| 6    | [Pré-processamento de dados e engenharia de atributos]()                                       | `/week-6/preprocessing/`             |
+| 7    | [MLPs avançados e pré-processamento (PyTorch/TensorFlow)]()                            | `/week-8/advanced-nns/`              |
+| 8    | [MLPs avançados, pré-processamento, TensorBoard (PyTorch/TensorFlow)]()                   | `/week-8/advanced-nns/`              |
 |------|-------------------------------------------------------------------------------|--------------------------------------|
-|      | 🖼️ **Part II — CNNs & Advanced Architectures**                               |    `/week-9/cnn-intro/`               |
-| 9    | [CNNs: Convolutions, pooling & architectures]()                                |                    |
-| 10   | [Project 1: 🦾 **PyTorch Digit and Letter Classification** - Oral Presentation](https://github.com/Mindful-AI-Assistants/2-ai-ml-emnist-vision-intelligence-pproject)      |  `/seminar-1/`                |
-| 11   | [Training CNNs: optimization & regularization](https://github.com/Mindful-AI-Assistants/1-AI_Machine-Learning_Hub/tree/d0607291473861cb84346d95baf1b324d41e07af/class__11-Training%20CNNs-%20optimization%20%26%20regularization)                             | `/week-11/cnn-training/`             |
-| 12   | [CNN Applications (vision tasks & augmentation)]()                 | `/week-12/cnn-apps/`                 |
+|      | 🖼️ **Parte II — CNNs e Arquiteturas Avançadas**                               |    `/week-9/cnn-intro/`               |
+| 9    | [CNNs: Convoluções, pooling e arquiteturas]()                                |                    |
+| 10   | [Projeto 1: 🦾 **Classificação de Dígitos e Letras com PyTorch** - Apresentação Oral](https://github.com/Mindful-AI-Assistants/2-ai-ml-emnist-vision-intelligence-pproject)      |  `/seminar-1/`                |
+| 11   | [Treinando CNNs: otimização e regularização](https://github.com/Mindful-AI-Assistants/1-AI_Machine-Learning_Hub/tree/d0607291473861cb84346d95baf1b324d41e07af/class__11-Training%20CNNs-%20optimization%20%26%20regularization)                             | `/week-11/cnn-training/`             |
+| 12   | [Aplicações de CNNs (tarefas de visão e aumento de dados)]()                 | `/week-12/cnn-apps/`                 |
 | 13   | [R-CNN, YOLO]()                                        | `/week-13/rnns/`                     |
-| 14   | [Encoder-Decoder , Style-Transfer, GAN]()                               | `/week-14/encoder-decoder/`          |
-| 15   | [Artificial Inteligence and ⚡️ Energy Cost](https://github.com/Mindful-AI-Assistants/1-AI_Machine-Learning_Hub/tree/30498cadc732287c37c6e4271a50d1b8a89f9ec9/class__15-AI%20and%20%E2%9A%A1%EF%B8%8F%20Energy%20Cost)                                                   | `/week-15/gans/`                     |
-| 16   | [Reinforcement Learning (Q-Learning, SARSA)]()                                   | `/week-17/rl/`                       |
-| 17   | [Project 2: 🛰️  **Object Detection in Satellite Images with YOLO** - Oral Presentation - Oral Presentation]()   | `/seminar-2/`  |
+| 14   | [Encoder-Decoder, Transferência de Estilo, GAN]()                               | `/week-14/encoder-decoder/`          |
+| 15   | [Inteligência Artificial e ⚡️ Custo de Energia](https://github.com/Mindful-AI-Assistants/1-AI_Machine-Learning_Hub/tree/30498cadc732287c37c6e4271a50d1b8a89f9ec9/class__15-AI%20and%20%E2%9A%A1%EF%B8%8F%20Energy%20Cost)                                                   | `/week-15/gans/`                     |
+| 16   | [Aprendizado por Reforço (Q-Learning, SARSA)]()                                   | `/week-17/rl/`                       |
+| 17   | [Projeto 2: 🛰️  **Detecção de Objetos em Imagens de Satélite com YOLO** - Apresentação Oral - Apresentação Oral]()   | `/seminar-2/`  |
 
 
 
 <br><br>
 
 
-## [Folder Structure]()
+## [Estrutura de Pastas]()
 
 <br>
 
@@ -342,66 +342,66 @@ graph TD
 <br><br>
 
 
-## [Related Project Repositories]() 
+## [Repositórios de Projetos Relacionados]() 
 
 
 <br>
 
-| Project | Architecture | Status |
+| Projeto | Arquitetura | Status |
 |---------|--------------|--------|
-| Image Classifier | CNN | Coming Soon |
-| Time Series | RNN | Coming Soon |
-| Image Generator | GAN | Coming Soon |
+| Classificador de Imagens | CNN | Em breve |
+| Séries Temporais | RNN | Em breve |
+| Gerador de Imagens | GAN | Em breve |
 
 
 
 <br><br>
 
 
-## [How to Use This Repo]()
+## [Como Usar Este Repositório]()
 
 
 <br>
 
 [1.]() Clone: `git clone https://github.com/yourusername/PUC-SP-ML-Integrated-Project-2026.git`.  
-[2.]() Add weekly folders with `README.md`, `.ipynb`, `.py` files.  
-[3.]() For PyTorch (local/Apple M): `pip install torch`. Fast on M-chips!  
+[2.]() Adicione pastas semanais com arquivos `README.md`, `.ipynb`, `.py`.  
+[3.]() Para PyTorch (local/Apple M): `pip install torch`. Rápido nos chips M!  
 [4.]() TensorFlow: `pip install tensorflow`.  
-[5.]() Run notebooks in Colab or Jupyter. Share publicly for extensionist credit. 
+[5.]() Execute os notebooks no Colab ou no Jupyter. Compartilhe publicamente para crédito de extensão. 
 
 
 <br><br>
 
 
-## [Grading & Assessment]()
+## [Notas e Avaliação]()
 
 
 <br>
 
-[-]() [**Seminar 1 (16 Apr 2026)**:]() Individual, weight 0.5. <br>
-[-]() [**Seminar 2 (18 Jun 2026)**:]() Individual, weight 0.5.
+[-]() [**Seminário 1 (16 abr 2026)**:]() Individual, peso 0.5. <br>
+[-]() [**Seminário 2 (18 jun 2026)**:]() Individual, peso 0.5.
 
 
 <br>
 
-Methods: Dialogued lectures, [TF]() / [PyTorch]() projects, active methodologies, continuous evals.
+Métodos: aulas dialogadas, projetos em [TF]() / [PyTorch](), metodologias ativas, avaliações contínuas.
 
 
 <br><br>
 
 
-## [Learning Resources]()
+## [Recursos de Aprendizado]()
 
 <br>
 
-[-]() PyTorch Tutorials <br>
-[-]() Fast.ai Practical Deep Learning <br>
+[-]() Tutoriais de PyTorch <br>
+[-]() Fast.ai Deep Learning Prático <br>
 [-]() Papers With Code 
 
 
 <br><br>
 
-⚡️ Getting Started
+⚡️ Primeiros Passos
 
 <br>
 
@@ -414,21 +414,21 @@ pip install torch torchvision tensorflow pandas numpy matplotlib wandb
 <br><br>
 
 
-## [Evaluation]()
+## [Avaliação]()
 
 
-| [Component]() | [Weight]() |
+| [Componente]() | [Peso]() |
 | ------------- | ------ |
-| Labs          | [20%]()    |
-| Projects      | [40%]()    |
-| Presentations | [20%]()    |
-| Exam          | [20%]()    |
+| Laboratórios  | [20%]()    |
+| Projetos      | [40%]()    |
+| Apresentações | [20%]()    |
+| Prova         | [20%]()    |
 
 
 <br><br>
 
 
-## [Tooling Stack]()
+## [Stack de Ferramentas]()
 
 <br>
 
@@ -439,33 +439,33 @@ pip install torch torchvision tensorflow pandas numpy matplotlib wandb
 
 <br><br>
 
-## [Contributing Guidelines]() 
+## [Diretrizes de Contribuição]() 
 
 
 [1.]() Fork → Clone → Branch (feat/cnn-week3) <br>
-[2.]() Add notebooks to architecture folders <br>
-[3.]() Update weekly schedule table <br>
-[4.]() Submit PR with results
+[2.]() Adicione notebooks às pastas de arquitetura <br>
+[3.]() Atualize a tabela do cronograma semanal <br>
+[4.]() Envie um PR com os resultados
 
 
 
 <br><br>
 
 
-## [Bibliographic References]()
+## [Referências Bibliográficas]()
 
 <br>
 
-### * [Core Literature:]()
+### * [Literatura Principal:]()
 
-[-]() Goodfellow et al. *Deep Learning* (2016) — Foundational architectures  <br>
-[-]() LeCun et al. *LeNet CNN* (1998) — Computer Vision  <br>
-[-]() Hochreiter & Schmidhuber. *LSTM* (1997) — Sequential Data  <br>
-[-]() Goodfellow et al. *GANs* (2014) — Data Generation  <br>
+[-]() Goodfellow et al. *Deep Learning* (2016) — Arquiteturas fundamentais  <br>
+[-]() LeCun et al. *LeNet CNN* (1998) — Visão Computacional  <br>
+[-]() Hochreiter & Schmidhuber. *LSTM* (1997) — Dados Sequenciais  <br>
+[-]() Goodfellow et al. *GANs* (2014) — Geração de Dados  <br>
 
 <br>
 
-### * [Basic]()
+### * [Básica]()
 
 [-]() GÉRON, Aurélien. *Hands-On Machine Learning with Scikit-Learn & TensorFlow*. O’Reilly Media, 2019. <br>
 [-]() NETTO, A.; MACIEL, F. *Python for Data Science and Machine Learning Made Simple*. Alta Books, 2021. <br>
@@ -474,7 +474,7 @@ pip install torch torchvision tensorflow pandas numpy matplotlib wandb
 
 <br>
 
-### * [Complementary]()
+### * [Complementar]()
 
 [-]() BIFET, A. et al. *Machine Learning for Data Streams*. MIT Press, 2018. <br>
 [-]() CANO, A. *Social Media and Machine Learning*. IntechOpen, 2020. <br>
@@ -493,12 +493,12 @@ pip install torch torchvision tensorflow pandas numpy matplotlib wandb
 
 
 
-## 💌 [Let the data flow... Ping Me !](mailto:fabicampanari@proton.me)
+## 💌 [Deixe os dados fluírem... Me chame !](mailto:fabicampanari@proton.me)
 
 <br>
 
 
-#### <p align="center">  🛸๋ My Contacts [Hub](https://linktr.ee/fabianacampanari)
+#### <p align="center">  🛸๋ Meus Contatos [Hub](https://linktr.ee/fabianacampanari)
 
 
 <br>
@@ -516,13 +516,13 @@ pip install torch torchvision tensorflow pandas numpy matplotlib wandb
 
 <br>
 
-<p align="center"> ➣➢➤ <a href="#top">Back to Top </a>
+<p align="center"> ➣➢➤ <a href="#top">Voltar ao Topo </a>
   
 
   
 #
  
-##### <p align="center">Copyright 2027 Mindful-AI-Assistants. Code released under the  [MIT license.](https://github.com/Mindful-AI-Assistants/CDIA-Entrepreneurship-Soft-Skills-PUC-SP/blob/21961c2693169d461c6e05900e3d25e28a292297/LICENSE)
+##### <p align="center">Copyright 2027 Mindful-AI-Assistants. Código distribuído sob a  [licença MIT.](https://github.com/Mindful-AI-Assistants/CDIA-Entrepreneurship-Soft-Skills-PUC-SP/blob/21961c2693169d461c6e05900e3d25e28a292297/LICENSE)
 
 
 
