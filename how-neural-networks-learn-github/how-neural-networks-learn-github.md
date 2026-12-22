@@ -2,6 +2,8 @@
 
 <br>
 
+>[!IMPORTANT]
+>
 > **The central idea:** signals are received, weighted, combined, and transformed into an output. During training, a neural network updates its weights so that its predictions become more accurate.
 
 <br>
