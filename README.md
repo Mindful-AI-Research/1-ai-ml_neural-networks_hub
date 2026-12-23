@@ -31,16 +31,24 @@
   <img alt="RL - Reinforcement Learning" src="https://img.shields.io/badge/RL-Reinforcement%20Learning-B8804A?labelColor=21131F" />
 </p>
 
-<br>
+
+<p align="center">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-Notebooks-C2185B?logo=pytorch&logoColor=white&labelColor=21131F" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-Notebooks-D4683A?logo=tensorflow&logoColor=white&labelColor=21131F" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-AD1457?logo=python&logoColor=white&labelColor=21131F" />
+  <img alt="PUC-SP 2026" src="https://img.shields.io/badge/PUC--SP-2026-8E3B5C?labelColor=21131F" />
+  <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-B8804A?labelColor=21131F" />
+</p>
+<!-- =========   END BADGES ========= -
+
+<br><br><br><br>
 
 #
 
-<br>
-<!-- =========   END BADGES ========= -
+<br><br><br><br>
 
 
 <!-- ========= Start Teaser ========= -->
-
 ###### <p align="center"> ✨ **Training models to predict the next token... 
 
 <br>
@@ -59,29 +67,22 @@
 <br>
 <!-- ========= END Teaser ========= -->
 
-<br>
+<br><br>
 
 #
 
 
-<br>
+<br><br>
 
-<!-- ========= START BADGES 2 ========= -->
+
+<!-- ♡ Sponsor ····· ॐ Mindful AI -->
 <p align="center">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-Notebooks-C2185B?logo=pytorch&logoColor=white&labelColor=21131F" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-Notebooks-D4683A?logo=tensorflow&logoColor=white&labelColor=21131F" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-AD1457?logo=python&logoColor=white&labelColor=21131F" />
-  <img alt="PUC-SP 2026" src="https://img.shields.io/badge/PUC--SP-2026-8E3B5C?labelColor=21131F" />
-  <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-B8804A?labelColor=21131F" />
-</p>
-
-
-
-
-
-
-<!-- ========= START SPONSOR BADGE ========= -->
-#### <p align="center">[![Sponsor ॐ ⋆ ⋆ ⋆ ⋆ Mindful AI ⋆ ⋆ ⋆ ⋆ 𖤐](https://img.shields.io/badge/Sponsor-%E0%A5%90%20%E2%8B%86%20%E2%8B%86%20%E2%8B%86%20%E2%8B%86%20Mindful%20AI%20%E2%8B%86%20%E2%8B%86%20%E2%8B%86%20%E2%8B%86%20%F0%96%A4%90-brightgreen?logo=github)](https://github.com/sponsors/Mindful-AI-Research)
+  <a href="https://github.com/sponsors/Mindful-AI-Research">
+    <img
+      src="https://img.shields.io/badge/Sponsor-%E0%A5%90%20%E2%8B%86%20Mindful%20AI%20%E2%8B%86%20Research%20%26%20Consulting%20%F0%96%A4%90%20%E2%8B%86-3A424C?style=for-the-badge&logo=githubsponsors&logoColor=white&labelColor=5C0011"
+      alt="Sponsor ॐ ⋆ Mindful AI ⋆ Research & Consulting 𖤐 ⋆"
+      height="36"
+    >
 
 <br><br>
 <!-- ========= END SPONSOR BADGE ========= -->
