@@ -3,12 +3,12 @@
 
 **\[[🇧🇷 Português](README.pt_BR.md)\] \[**[🇺🇸 English](README.md)**\]**
 
-<br><br>
+<br><br><br><br> <br><br>
 
 <!-- ========= Start REPO TITLE ========= -->
 # <p align="center">1 - [AI / ML]() · [Neural Networks]() · [Hub]() 🦾👁️🪽 </p> 
 
-### <p align="center">A structured learning path through Neural Networks, from perceptrons and multilayer networks (MLPs) to CNNs, object detection, generative models, and reinforcement learning. Each week combines theory, hands-on PyTorch and TensorFlow notebooks, model training and evaluation, and applied projects grounded in real-world AI use cases.
+#### <p align="center">A structured learning path through Neural Networks, from perceptrons and multilayer networks (MLPs) to CNNs, object detection, generative models, and reinforcement learning. Each week combines theory, hands-on PyTorch and TensorFlow notebooks, model training and evaluation, and applied projects grounded in real-world AI use cases.
 
 
 <br><br>
@@ -17,11 +17,12 @@
  ###  <p align="center"> Neural Networks • Deep Learning • Real-world Applications </p> 
 
 #### <p align="center"> PUC-SP • 5th and  6th  Semester • 2026 </p>
-
+<!-- ========= END REPO TITLE ========= -->
  
  
  <br> <br>
 
+<!-- ========= START BADGES ========= -->
 <p align="center">
   <img alt="MLP - Neural Networks" src="https://img.shields.io/badge/MLP-Neural%20Networks-C2185B?labelColor=21131F" />
   <img alt="CNN - Computer Vision" src="https://img.shields.io/badge/CNN-Computer%20Vision-AD1457?labelColor=21131F" />
@@ -30,25 +31,13 @@
   <img alt="RL - Reinforcement Learning" src="https://img.shields.io/badge/RL-Reinforcement%20Learning-B8804A?labelColor=21131F" />
 </p>
 
-
- <br><br>
-
-
-
-
-
-<!-- ========= END REPO TITLE ========= -->
-
-<!-- ========= START BADGES ========= -->
-
-
-
 <br>
 
 #
 
 <br>
-<!-- ========= END START BADGES ========= -->
+<!-- =========   END BADGES ========= -
+
 
 <!-- ========= Start Teaser ========= -->
 
@@ -68,13 +57,16 @@
 ### <p align="center"> ⚡️
 
 <br>
-
-#
+<!-- ========= END Teaser ========= -->
 
 <br>
 
-<!-- ========= END Teaser ========= -->
+#
 
+
+<br>
+
+<!-- ========= START BADGES 2 ========= -->
 <p align="center">
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-Notebooks-C2185B?logo=pytorch&logoColor=white&labelColor=21131F" />
   <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-Notebooks-D4683A?logo=tensorflow&logoColor=white&labelColor=21131F" />
