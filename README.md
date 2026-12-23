@@ -10,39 +10,82 @@
 
 ### <p align="center">A structured learning path through Neural Networks, from perceptrons and multilayer networks (MLPs) to CNNs, object detection, generative models, and reinforcement learning. Each week combines theory, hands-on PyTorch and TensorFlow notebooks, model training and evaluation, and applied projects grounded in real-world AI use cases.
 
- <br> <br>
 
-###  <p align="center"> Neural Networks • Deep Learning • Real-world Applications </p> 
+<br><br>
+
+
+ ###  <p align="center"> Neural Networks • Deep Learning • Real-world Applications </p> 
 
 #### <p align="center"> PUC-SP • 5th and  6th  Semester • 2026 </p>
 
+ 
+ 
+ <br> <br>
 
-<br><br>
+<p align="center">
+  <img alt="MLP - Neural Networks" src="https://img.shields.io/badge/MLP-Neural%20Networks-C2185B?labelColor=21131F" />
+  <img alt="CNN - Computer Vision" src="https://img.shields.io/badge/CNN-Computer%20Vision-AD1457?labelColor=21131F" />
+  <img alt="RNN - Sequential Data" src="https://img.shields.io/badge/RNN-Sequential%20Data-8E3B5C?labelColor=21131F" />
+  <img alt="GAN - Generative Models" src="https://img.shields.io/badge/GAN-Generative%20Models-D4683A?labelColor=21131F" />
+  <img alt="RL - Reinforcement Learning" src="https://img.shields.io/badge/RL-Reinforcement%20Learning-B8804A?labelColor=21131F" />
+</p>
+
+
+ <br><br>
+
+
+
+
+
 <!-- ========= END REPO TITLE ========= -->
 
 <!-- ========= START BADGES ========= -->
-<p align="center">
-  <img src="https://img.shields.io/badge/MLP-Neural%20Networks-1ABC9C" />
-  <img src="https://img.shields.io/badge/CNN-Computer%20Vision-16A085" />
-  <img src="https://img.shields.io/badge/RNN-Sequential%20Data-48C9B0" />
-  <img src="https://img.shields.io/badge/GAN-Generative%20Models-20B2AA" />
-  <img src="https://img.shields.io/badge/RL-Reinforcement%20Learning-76D7C4" />
-</p>
 
-<br><br>
-<!-- ========= END START BADGES ========= -->
 
-<!-- ========= Start Teaser ========= -->
-###### <p align="center"> ✨ **Training models to predict the next token... while humans question the previous one .** ✨
-###### <p align="center"> ***Turning papers into projects, confusion into intuition, and GPUs into room heaters since forever***
-#### <p align="center"> ⚡️
 
 <br>
 
 #
 
 <br>
+<!-- ========= END START BADGES ========= -->
+
+<!-- ========= Start Teaser ========= -->
+
+###### <p align="center"> ✨ **Training models to predict the next token... 
+
+<br>
+
+###### <p align="center"> ✨ while humans question the previous one .** ✨
+
+
+<br>
+
+###### <p align="center"> ***Turning papers into projects, confusion into intuition, and GPUs into room heaters since forever***
+
+<br>
+
+### <p align="center"> ⚡️
+
+<br>
+
+#
+
+<br>
+
 <!-- ========= END Teaser ========= -->
+
+<p align="center">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-Notebooks-C2185B?logo=pytorch&logoColor=white&labelColor=21131F" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-Notebooks-D4683A?logo=tensorflow&logoColor=white&labelColor=21131F" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-AD1457?logo=python&logoColor=white&labelColor=21131F" />
+  <img alt="PUC-SP 2026" src="https://img.shields.io/badge/PUC--SP-2026-8E3B5C?labelColor=21131F" />
+  <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-B8804A?labelColor=21131F" />
+</p>
+
+
+
+
 
 
 <!-- ========= START SPONSOR BADGE ========= -->
