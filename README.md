@@ -39,6 +39,8 @@
   <img alt="PUC-SP 2026" src="https://img.shields.io/badge/PUC--SP-2026-8E3B5C?labelColor=21131F" />
   <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-B8804A?labelColor=21131F" />
 </p>
+
+<br><br><br><br>
 <!-- =========   END BADGES ========= -
 
 <br><br><br><br>
@@ -63,8 +65,6 @@
 <br>
 
 ### <p align="center"> ⚡️
-
-<br>
 <!-- ========= END Teaser ========= -->
 
 <br><br>
