@@ -8,6 +8,13 @@
 <!-- ========= Start REPO TITLE ========= -->
 # <p align="center">1 - [AI / ML]() · [Neural Networks]() · [Hub]() 🦾👁️🪽 </p> 
 
+<br><br><br>
+
+<p align="center"><img src="https://github.com/user-attachments/assets/db3245b3-f465-46f6-a61a-44f468a90df7" />
+
+<br><br><br>
+
+
 #### <p align="center">A structured learning path through Neural Networks, from perceptrons and multilayer networks (MLPs) to CNNs, object detection, generative models, and reinforcement learning. Each week combines theory, hands-on PyTorch and TensorFlow notebooks, model training and evaluation, and applied projects grounded in real-world AI use cases.
 
 
