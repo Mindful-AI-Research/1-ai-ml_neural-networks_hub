@@ -272,9 +272,12 @@ That’s Machine Learning: systems that learn patterns from data.
 
 ## [Types de Neural Networks in Artificial Intelligence]()
 
+<br><br>
+
 
 <p align="center">
-<img src="https://github.com/user-attachments/assets/e5adf0e2-c6d1-4f92-8391-b86f450414a7"/> </p>
+<img src="https://github.com/user-attachments/assets/e5adf0e2-c6d1-4f92-8391-b86f450414a7" width="520"/>
+</p>
 
 
 <br><br>
