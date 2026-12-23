@@ -31,11 +31,12 @@
   <img alt="RL - Reinforcement Learning" src="https://img.shields.io/badge/RL-Reinforcement%20Learning-B8804A?labelColor=21131F" />
 </p>
 
-<br>
+<br><br>
 
-#
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
-<br>
+<br><br>
+
 <!-- =========   END BADGES ========= -
 
 
@@ -61,7 +62,8 @@
 
 <br>
 
-#
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
 
 
 <br>
@@ -102,11 +104,12 @@
 **Professor:**  [✨ Rooney Ribeiro Albuquerque Coelho](https://www.linkedin.com/in/rooney-coelho-320857182/)  <br>
 **Author:** [Fabiana ⚡️ Campnari]() 
 
-<br>
+<br><br>
 
-#
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
-<br>
+
+<br><br>
 <!-- ========= END Institucional INFO ========= -->
 
 
@@ -120,10 +123,11 @@
 
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 
 <br><br>
+<!-- ========= END Institucional INFO ========= -->
 <!-- ========= END NOTE ========= -->
 
 
@@ -147,13 +151,12 @@
 
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 
 <br><br>
+<!-- ========= END Institucional INFO ========= -->
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
-
-
 
 
 > [!IMPORTANT]
@@ -166,12 +169,19 @@
 
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+<!-- ========= END Institucional INFO ========= -->
+
 
 
 <br><br>
-<!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
 
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
+
+
+<br><br>
+<!-- ========= END Institucional INFO ========= -->
 
 
 <!-- ========= START Repo TIP ========= -->
@@ -271,11 +281,13 @@ That’s Machine Learning: systems that learn patterns from data.
 ## [Types de Neural Networks in Artificial Intelligence]()
 
 
-<p align="center">
-<img src="https://github.com/user-attachments/assets/e5adf0e2-c6d1-4f92-8391-b86f450414a7"/> </p>
+<br><br>
+
+<p align="center"> <img width="880" height="6" alt="divider-red" src="https://github.com/user-attachments/assets/3f55be95-106d-4fac-830f-50cb980264e6" />
 
 
 <br><br>
+<!-- ========= END Institucional INFO ========= -->
 
 
 ## Table of Contents
