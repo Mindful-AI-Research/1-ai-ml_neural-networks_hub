@@ -31,6 +31,17 @@
   <img alt="RL - Reinforcement Learning" src="https://img.shields.io/badge/RL-Reinforcement%20Learning-B8804A?labelColor=21131F" />
 </p>
 
+<!-- ========= START BADGES 2 ========= -->
+<p align="center">
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-Notebooks-C2185B?logo=pytorch&logoColor=white&labelColor=21131F" />
+  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-Notebooks-D4683A?logo=tensorflow&logoColor=white&labelColor=21131F" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-AD1457?logo=python&logoColor=white&labelColor=21131F" />
+  <img alt="PUC-SP 2026" src="https://img.shields.io/badge/PUC--SP-2026-8E3B5C?labelColor=21131F" />
+  <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-B8804A?labelColor=21131F" />
+</p>
+
+
+
 <br>
 
 #
@@ -64,16 +75,7 @@
 #
 
 
-<br>
-
-<!-- ========= START BADGES 2 ========= -->
-<p align="center">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-Notebooks-C2185B?logo=pytorch&logoColor=white&labelColor=21131F" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-Notebooks-D4683A?logo=tensorflow&logoColor=white&labelColor=21131F" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.10%2B-AD1457?logo=python&logoColor=white&labelColor=21131F" />
-  <img alt="PUC-SP 2026" src="https://img.shields.io/badge/PUC--SP-2026-8E3B5C?labelColor=21131F" />
-  <img alt="MIT License" src="https://img.shields.io/badge/License-MIT-B8804A?labelColor=21131F" />
-</p>
+<br><br><br>
 
 
 
