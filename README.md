@@ -8,11 +8,14 @@
 <!-- ========= Start REPO TITLE ========= -->
 # <p align="center">1 - [AI / ML]() · [Neural Networks]() · [Hub]() 🦾👁️🪽 </p> 
 
-### <p align="center">A structured journey through **Neural Networks**, from foundational concepts to advanced architectures, combining theory, hands-on experimentation, model development, and real-world AI applications.</p>
+### <p align="center">A structured learning path through Neural Networks, from perceptrons and multilayer networks (MLPs) to CNNs, object detection, generative models, and reinforcement learning. Each week combines theory, hands-on PyTorch and TensorFlow notebooks, model training and evaluation, and applied projects grounded in real-world AI use cases.
 
  <br> <br>
 
-#### <p align="center"> PUC-SP • 5th and  6th  Semester • 2026 </p> <p align="center"> Neural Networks • Deep Learning • Real-world Applications </p> 
+###  <p align="center"> Neural Networks • Deep Learning • Real-world Applications </p> 
+
+#### <p align="center"> PUC-SP • 5th and  6th  Semester • 2026 </p>
+
 
 <br><br>
 <!-- ========= END REPO TITLE ========= -->
