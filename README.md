@@ -49,11 +49,11 @@
 </p>
 
 <br><br><br><br>
-<!-- =========   END BADGES ========= -
+<!-- =========   END BADGES ========= -->
 
 <br><br><br><br>
 
-#
+<p align="center"> <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
 
 <br><br><br><br>
 
@@ -77,7 +77,8 @@
 
 <br><br>
 
-#
+ <p align="center">   <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
+
 
 
 <br><br><br>
@@ -96,9 +97,7 @@
 <!-- ========= END SPONSOR BADGE ========= -->
 
 <!-- =========  START PUC HEADER GIF ========= -->
-<p align="center">
-   <img src="https://github.com/user-attachments/assets/791a69e2-d09a-429f-9257-f6667fff5c04 ">
- </p>
+ <p align="center">   <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
 
 <br><br>
 <!-- =========  END PUC HEADER GIF ========= -->
@@ -129,7 +128,7 @@
 
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+ <p align="center">   <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
 
 
 <br><br>
@@ -177,8 +176,7 @@
 
 <br><br>
 
-<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
-
+ <p align="center">   <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
 
 <br><br>
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
