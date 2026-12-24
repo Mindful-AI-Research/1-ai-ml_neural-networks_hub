@@ -143,14 +143,16 @@
 >
 > **AI/ML Project 2 · Computer Vision · Helipoint Detector**
 >
+> #
+>
 > Explore the complementary geospatial intelligence system focused on satellite-based helipad detection:
 >
-> 🔗 [**Helipoint Detector — Computer Vision Project**](https://github.com/Mindful-AI-Assistants/3-project-ai-ml-yolo-helipoint-detector)
+> 🔗 [**AI/ML Project 2 · Computer Vision · Helipoint Detector — Computer Vision Project**](https://github.com/Mindful-AI-Assistants/3-project-ai-ml-yolo-helipoint-detector)
 >
 >
 > #
 >
-> 🔗 **[AI/ML Project 1 · Computer Vision · EMNIST Vision Intelligence](https://github.com/Mindful-AI-Assistants/2-project-ai-ml-emnist-vision-intelligence)**
+> 🔗 **[AI/ML Project 2 · Computer Vision · EMNIST Vision Intelligence](https://raw.githubusercontent.com/Mindful-AI-Research/2-project-ai-ml-emnist-vision-intelligence)**
 >
 > A deep learning system for handwritten character recognition using PyTorch and Streamlit.
 
