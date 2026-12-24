@@ -53,7 +53,8 @@
 
 <br><br><br><br>
 
-<p align="center"> <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
 
 <br><br><br><br>
 
@@ -77,7 +78,8 @@
 
 <br><br>
 
- <p align="center">   <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
 
 
 
@@ -128,7 +130,8 @@
 
 <br><br>
 
- <p align="center">   <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
 
 
 <br><br>
@@ -161,6 +164,11 @@
 
 
 <br><br>
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
+
+<br><br>
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
 
 
@@ -176,7 +184,8 @@
 
 <br><br>
 
- <p align="center">   <img src="https://github.com/user-attachments/assets/a60640ec-9da1-4df3-9c8f-6775f4ab2195" />
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
 
 <br><br>
 <!-- ========= END MAIN REPO / Projects REFERENCES ========= -->
@@ -225,6 +234,13 @@
 >  <br>
 >
 > [_Signal]() > noise. [Curiosity]() > hype. [Coffee]() > convergence._
+
+
+<br><br>
+
+
+<p align="center"><img src="https://raw.githubusercontent.com/Mindful-AI-Research/3-project-ai-ml-yolo-helipad_detector/main/assets/divider.svg" alt="" width="100%" /></p>
+
 
 <br><br>
 <!-- ========= END Repo TIP ========= -->
